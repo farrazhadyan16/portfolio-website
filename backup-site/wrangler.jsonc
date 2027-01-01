@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-backup",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "farrazhadyan.my.id/*", "zone_name": "farrazhadyan.my.id" },
+    { "pattern": "www.farrazhadyan.my.id/*", "zone_name": "farrazhadyan.my.id" },
+    { "pattern": "pos-demo.farrazhadyan.my.id/*", "zone_name": "farrazhadyan.my.id" }
+  ],
+  "assets": {
+    "directory": "build/site",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  }
+}

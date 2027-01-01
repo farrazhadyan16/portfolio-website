@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-backup-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "snapshot": "node snapshot.mjs",
+    "test": "node --test",
+    "dev": "wrangler dev",
+    "deploy": "npm run snapshot && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}

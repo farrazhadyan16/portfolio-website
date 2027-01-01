@@ -1,0 +1,29 @@
+# Git
+.git/
+.gitignore
+
+# Binary
+portfolio-backend
+portfolio-backend.exe
+*.exe
+
+# Database & SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment
+.env*
+!.env.example
+
+# Uploads
+uploads/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+

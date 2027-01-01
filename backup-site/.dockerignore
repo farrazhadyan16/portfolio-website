@@ -1,0 +1,13 @@
+node_modules/
+build/
+build.new/
+.wrangler/
+test/
+dist/
+vendor/
+tmp/
+*.exe
+*.log
+.git/
+.env*
+.dev.vars
